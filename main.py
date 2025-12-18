@@ -18,4 +18,5 @@ async def ping(interaction: discord.Interaction):
         "🏓 Pong! Paraná RP ativo."
     )
 
+
 bot.run(os.getenv("DISCORD_TOKEN"))
